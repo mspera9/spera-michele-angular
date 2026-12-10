@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
   styleUrl: './third-component.css',
   templateUrl: './third-component.html',
 })
-export class ThirdComponent {}
+export class ThirdComponent {
+  name = 'terzo';
+}
